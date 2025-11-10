@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-gray-50 text-gray-900; }
+
+/* Scrollbar styling for lists/cards */
+.scroll-area {
+  scrollbar-width: thin;
+  scrollbar-color: #e879f9 transparent; /* fuchsia-400 */
+}
+.scroll-area::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-area::-webkit-scrollbar-thumb {
+  background-color: #e879f9; /* fuchsia-400 */
+  border-radius: 8px;
+}
+.scroll-area::-webkit-scrollbar-track { background: transparent; }
